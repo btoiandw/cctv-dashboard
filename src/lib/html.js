@@ -1,4 +1,4 @@
 // ผูก htm กับ React — ใช้เขียน template แทน JSX
 import React from "react";
 import htm from "htm";
-export const html=htm.bind(React.createElement);
+export const html = htm.bind(React.createElement);
