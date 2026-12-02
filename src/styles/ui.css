@@ -1,0 +1,11 @@
+/* ส่วนประกอบ UI: ปุ่ม ช่องกรอก โมดัล ฟอร์ม */
+.btn{border:1px solid var(--ln);cursor:pointer;font:inherit;font-size:14px;color:var(--tx);background:var(--card);padding:8px 14px;border-radius:10px;transition:background .15s,border-color .15s}
+.btn:hover{background:var(--bg);border-color:var(--mu)}
+.btn.on,.btn.p{background:var(--ac);border-color:var(--ac);color:#fff}.btn.on:hover,.btn.p:hover{background:var(--ac);filter:brightness(1.08)}
+.btn.d{color:#e5584e}.btn:disabled{opacity:.45;cursor:not-allowed}
+.btn:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--b);outline-offset:2px}
+.pill{padding:6px 14px;font-size:13px;font-weight:500}.pill b{color:var(--ac)}
+input,select{font:inherit;color:var(--tx);background:var(--card);border:1px solid var(--ln);border-radius:10px;padding:8px 12px;min-width:0}
+.ov{position:fixed;inset:0;background:rgba(15,20,30,.45);display:grid;place-items:center;padding:16px;z-index:20;overflow:auto}.md{width:min(440px,100%);padding:24px;box-shadow:0 16px 40px var(--sh1)}
+.fld{display:grid;gap:5px;margin-bottom:12px;font-size:13px;color:var(--mu)}.err{color:#e5584e;font-size:13px;margin:0 0 10px}
+.fg{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:0 16px}.fld input,.fld select{width:100%}

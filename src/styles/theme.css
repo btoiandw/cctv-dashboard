@@ -1,0 +1,4 @@
+/* ธีม: ตัวแปรสี (สว่าง/มืด) — แก้สี/โทนที่นี่ */
+:root{--bg:#f6f7f9;--card:#fff;--tx:#1f2937;--mu:#667085;--sh1:rgba(16,24,40,.08);--sh2:rgba(16,24,40,.04);--ln:#e4e7ec;--b:#5b8def;--m:#3fb68b;--c:#ee8277;--v:#8b7bd8;--ac:#3f6fd8;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#13161b;--card:#1b1f26;--tx:#e6e8ec;--mu:#9aa3b2;--sh1:rgba(0,0,0,.4);--sh2:rgba(0,0,0,.2);--ln:#2a303a}}
+:root[data-theme="dark"]{--bg:#13161b;--card:#1b1f26;--tx:#e6e8ec;--mu:#9aa3b2;--sh1:rgba(0,0,0,.4);--sh2:rgba(0,0,0,.2);--ln:#2a303a}
